@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T00:40:35.302Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T03:18:38.954Z",
+  "date": "2026-12-04",
   "source": "eco-scan:2026-11-16 (raw.githubusercontent.com) preferred stars/npm weekly + github:api (404 reachability) + npm:downloads (missing eco fields)",
   "summary": {
     "total": 26,
@@ -147,9 +147,9 @@
       "status": 200,
       "live": true,
       "stars": 1,
-      "weeklyDownloads": 459350,
+      "weeklyDownloads": 450100,
       "deadSince": null,
-      "lastSeenAt": "2026-12-03",
+      "lastSeenAt": "2026-12-04",
       "fallback": false,
       "error": null
     },
