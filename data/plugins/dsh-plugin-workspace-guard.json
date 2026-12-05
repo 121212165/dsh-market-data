@@ -1,0 +1,21 @@
+{
+  "id": "dsh-plugin-workspace-guard",
+  "repo": "121212165/dsh-plugin-workspace-guard",
+  "name": "工作区护栏",
+  "oneLiner": "写 .env、私钥、云凭据前先拦下，rm -rf / 一类命令执行前拒绝，违规落 JSONL 可回看",
+  "category": "工具与质量",
+  "entries": [
+    "/guard",
+    "/guard-check",
+    "/guard-log"
+  ],
+  "requires": [
+    "tools",
+    "systemPrompt"
+  ],
+  "dshRange": ">=0.2.0-rc.1 <0.3.0",
+  "license": "MIT",
+  "author": "121212165",
+  "borrowedFrom": [],
+  "verifiedAt": "2026-12-05"
+}
