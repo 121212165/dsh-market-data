@@ -1,0 +1,19 @@
+{
+  "id": "dsh-plugin-clarity",
+  "repo": "121212165/dsh-plugin-clarity",
+  "name": "澄明自助",
+  "oneLiner": "本地优先的低强度心理自助练习：六张方法卡、显式偏好推荐、可删除的本地体验记录（不读会话、不调模型）",
+  "category": "工具与质量",
+  "entries": [
+    "澄明 · 自助练习"
+  ],
+  "requires": [
+    "slots",
+    "locale"
+  ],
+  "dshRange": ">=0.2.0-rc.2 <0.3.0",
+  "license": "MIT",
+  "author": "121212165",
+  "borrowedFrom": [],
+  "verifiedAt": "2026-12-20"
+}
