@@ -1,0 +1,22 @@
+{
+  "id": "dsh-plugin-audit-ledger",
+  "repo": "121212165/dsh-plugin-audit-ledger",
+  "name": "审计账本",
+  "oneLiner": "每次工具调用写进哈希链 JSONL，改一条就验不过；按工具统计、按时间查询、导出 Markdown/JSONL",
+  "category": "工具与质量",
+  "entries": [
+    "/audit",
+    "/audit-verify",
+    "/audit-stats",
+    "/audit-export"
+  ],
+  "requires": [
+    "tools",
+    "systemPrompt"
+  ],
+  "dshRange": ">=0.2.0-rc.1 <0.3.0",
+  "license": "MIT",
+  "author": "121212165",
+  "borrowedFrom": [],
+  "verifiedAt": "2026-12-05"
+}
