@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:26:27.694Z",
+  "generatedAt": "2026-12-20T21:40:13.665Z",
   "source": "dsh-market-data",
   "plugins": [
     {
@@ -55,6 +55,73 @@
               "detail": "省钱组合 · members[0]"
             }
           ]
+        },
+        {
+          "key": "fused",
+          "label": "被融合",
+          "weight": 4,
+          "count": 0,
+          "subtotal": 0,
+          "sources": []
+        },
+        {
+          "key": "validVotes",
+          "label": "有效票",
+          "weight": 1,
+          "count": 0,
+          "subtotal": 0,
+          "sources": [],
+          "excluded": {
+            "duplicates": 0,
+            "underAge": 0,
+            "invalid": 0
+          },
+          "recordedVotes": 0,
+          "rawReactions": null
+        }
+      ]
+    },
+    {
+      "id": "dsh-plugin-clarity",
+      "repo": "121212165/dsh-plugin-clarity",
+      "name": "澄明自助",
+      "oneLiner": "本地优先的低强度心理自助练习：六张方法卡、显式偏好推荐、可删除的本地体验记录（不读会话、不调模型）",
+      "category": "工具与质量",
+      "entries": [
+        "澄明 · 自助练习"
+      ],
+      "requires": [
+        "slots",
+        "locale"
+      ],
+      "dshRange": ">=0.2.0-rc.2 <0.3.0",
+      "license": "MIT",
+      "author": "121212165",
+      "borrowedFrom": [],
+      "verifiedAt": "2026-12-20",
+      "votes": 0,
+      "score": 5,
+      "scoreBreakdown": [
+        {
+          "key": "included",
+          "label": "收录",
+          "weight": 5,
+          "count": 1,
+          "subtotal": 5,
+          "sources": [
+            {
+              "id": "dsh-plugin-clarity",
+              "detail": "data/plugins/dsh-plugin-clarity.json"
+            }
+          ]
+        },
+        {
+          "key": "grouped",
+          "label": "被组合",
+          "weight": 3,
+          "count": 0,
+          "subtotal": 0,
+          "sources": []
         },
         {
           "key": "fused",
