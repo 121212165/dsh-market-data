@@ -726,8 +726,8 @@
       "npm": "@deepseek-ai/dsh-plugin-market",
       "votes": 0,
       "stars": 2,
-      "weeklyDownloads": 588680,
-      "lastSeenAt": "2026-12-19",
+      "weeklyDownloads": 621433,
+      "lastSeenAt": "2026-12-20",
       "score": 5,
       "scoreBreakdown": [
         {
@@ -1938,7 +1938,7 @@
       "stars": 1,
       "weeklyDownloads": 23,
       "deadSince": "2026-11-09",
-      "demotionReason": "仓库 404 已持续 40 天（自 2026-11-09）",
+      "demotionReason": "仓库 404 已持续 41 天（自 2026-11-09）",
       "score": 5,
       "scoreBreakdown": [
         {
