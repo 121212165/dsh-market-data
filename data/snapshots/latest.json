@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T08:21:48.683Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-21T09:07:40.351Z",
+  "date": "2026-12-21",
   "source": "eco-scan:2026-11-16 (raw.githubusercontent.com) preferred stars/npm weekly + github:api (404 reachability) + npm:downloads (missing eco fields)",
   "summary": {
-    "total": 26,
-    "live": 25,
+    "total": 27,
+    "live": 26,
     "dead": 1,
     "fallback": 0
   },
@@ -20,6 +20,19 @@
       "weeklyDownloads": 168,
       "deadSince": null,
       "lastSeenAt": "2026-11-16",
+      "fallback": false,
+      "error": null
+    },
+    {
+      "pluginId": "dsh-plugin-clarity",
+      "repo": "121212165/dsh-plugin-clarity",
+      "npm": null,
+      "status": 200,
+      "live": true,
+      "stars": 0,
+      "weeklyDownloads": null,
+      "deadSince": null,
+      "lastSeenAt": "2026-12-21",
       "fallback": false,
       "error": null
     },
@@ -147,9 +160,9 @@
       "status": 200,
       "live": true,
       "stars": 2,
-      "weeklyDownloads": 621433,
+      "weeklyDownloads": 625331,
       "deadSince": null,
-      "lastSeenAt": "2026-12-20",
+      "lastSeenAt": "2026-12-21",
       "fallback": false,
       "error": null
     },
