@@ -101,7 +101,7 @@
       "verifiedAt": "2026-12-20",
       "votes": 0,
       "stars": 0,
-      "lastSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
       "score": 5,
       "scoreBreakdown": [
         {
@@ -616,6 +616,80 @@
       ]
     },
     {
+      "id": "dsh-plugin-feature-auditor",
+      "repo": "121212165/dsh-plugin-feature-auditor",
+      "name": "插件审核台",
+      "oneLiner": "只读审核 GitHub 上的 DSH 插件：带行号静态快照 + 人工审批台账（不调模型、不执行仓库代码、不自动修复/回归/建 PR）",
+      "category": "构建与开发工具",
+      "entries": [
+        "plugin_audit_fetch_repo",
+        "plugin_audit_save_report",
+        "/plugin-audit-list",
+        "/plugin-audit-show",
+        "/plugin-audit-decide"
+      ],
+      "requires": [
+        "commands",
+        "tools",
+        "subprocess"
+      ],
+      "dshRange": ">=0.2.0-rc.1 <0.3.0",
+      "license": "MIT",
+      "author": "121212165",
+      "borrowedFrom": [],
+      "verifiedAt": "2026-12-19",
+      "votes": 0,
+      "stars": 0,
+      "lastSeenAt": "2026-12-22",
+      "score": 5,
+      "scoreBreakdown": [
+        {
+          "key": "included",
+          "label": "收录",
+          "weight": 5,
+          "count": 1,
+          "subtotal": 5,
+          "sources": [
+            {
+              "id": "dsh-plugin-feature-auditor",
+              "detail": "data/plugins/dsh-plugin-feature-auditor.json"
+            }
+          ]
+        },
+        {
+          "key": "grouped",
+          "label": "被组合",
+          "weight": 3,
+          "count": 0,
+          "subtotal": 0,
+          "sources": []
+        },
+        {
+          "key": "fused",
+          "label": "被融合",
+          "weight": 4,
+          "count": 0,
+          "subtotal": 0,
+          "sources": []
+        },
+        {
+          "key": "validVotes",
+          "label": "有效票",
+          "weight": 1,
+          "count": 0,
+          "subtotal": 0,
+          "sources": [],
+          "excluded": {
+            "duplicates": 0,
+            "underAge": 0,
+            "invalid": 0
+          },
+          "recordedVotes": 0,
+          "rawReactions": null
+        }
+      ]
+    },
+    {
       "id": "dsh-plugin-html-report",
       "repo": "121212165/dsh-plugin-html-report",
       "npm": "@deepseek-ai/dsh-plugin-html-report",
@@ -796,7 +870,7 @@
       "votes": 0,
       "stars": 2,
       "weeklyDownloads": 625331,
-      "lastSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
       "score": 5,
       "scoreBreakdown": [
         {
@@ -2007,7 +2081,7 @@
       "stars": 1,
       "weeklyDownloads": 23,
       "deadSince": "2026-11-09",
-      "demotionReason": "仓库 404 已持续 42 天（自 2026-11-09）",
+      "demotionReason": "仓库 404 已持续 43 天（自 2026-11-09）",
       "staleReason": "超过 30 天无更新（自 2026-11-21）",
       "score": 5,
       "scoreBreakdown": [

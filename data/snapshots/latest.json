@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T09:07:40.351Z",
-  "date": "2026-12-21",
+  "generatedAt": "2026-12-22T09:08:06.624Z",
+  "date": "2026-12-22",
   "source": "eco-scan:2026-11-16 (raw.githubusercontent.com) preferred stars/npm weekly + github:api (404 reachability) + npm:downloads (missing eco fields)",
   "summary": {
-    "total": 27,
-    "live": 26,
+    "total": 28,
+    "live": 27,
     "dead": 1,
     "fallback": 0
   },
@@ -32,7 +32,7 @@
       "stars": 0,
       "weeklyDownloads": null,
       "deadSince": null,
-      "lastSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
       "fallback": false,
       "error": null
     },
@@ -115,6 +115,19 @@
       "error": null
     },
     {
+      "pluginId": "dsh-plugin-feature-auditor",
+      "repo": "121212165/dsh-plugin-feature-auditor",
+      "npm": null,
+      "status": 200,
+      "live": true,
+      "stars": 0,
+      "weeklyDownloads": null,
+      "deadSince": null,
+      "lastSeenAt": "2026-12-22",
+      "fallback": false,
+      "error": null
+    },
+    {
       "pluginId": "dsh-plugin-html-report",
       "repo": "121212165/dsh-plugin-html-report",
       "npm": "@deepseek-ai/dsh-plugin-html-report",
@@ -162,7 +175,7 @@
       "stars": 2,
       "weeklyDownloads": 625331,
       "deadSince": null,
-      "lastSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-22",
       "fallback": false,
       "error": null
     },
