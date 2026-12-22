@@ -1,0 +1,24 @@
+{
+  "id": "dsh-plugin-feature-auditor",
+  "repo": "121212165/dsh-plugin-feature-auditor",
+  "name": "插件审核台",
+  "oneLiner": "只读审核 GitHub 上的 DSH 插件：带行号静态快照 + 人工审批台账（不调模型、不执行仓库代码、不自动修复/回归/建 PR）",
+  "category": "构建与开发工具",
+  "entries": [
+    "plugin_audit_fetch_repo",
+    "plugin_audit_save_report",
+    "/plugin-audit-list",
+    "/plugin-audit-show",
+    "/plugin-audit-decide"
+  ],
+  "requires": [
+    "commands",
+    "tools",
+    "subprocess"
+  ],
+  "dshRange": ">=0.2.0-rc.1 <0.3.0",
+  "license": "MIT",
+  "author": "121212165",
+  "borrowedFrom": [],
+  "verifiedAt": "2026-12-19"
+}
