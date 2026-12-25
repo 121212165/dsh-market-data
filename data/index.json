@@ -101,7 +101,7 @@
       "verifiedAt": "2026-12-20",
       "votes": 0,
       "stars": 0,
-      "lastSeenAt": "2026-12-24",
+      "lastSeenAt": "2026-12-25",
       "score": 5,
       "scoreBreakdown": [
         {
@@ -640,7 +640,7 @@
       "verifiedAt": "2026-12-19",
       "votes": 0,
       "stars": 0,
-      "lastSeenAt": "2026-12-24",
+      "lastSeenAt": "2026-12-25",
       "score": 5,
       "scoreBreakdown": [
         {
@@ -869,8 +869,8 @@
       "npm": "@deepseek-ai/dsh-plugin-market",
       "votes": 0,
       "stars": 2,
-      "weeklyDownloads": 592595,
-      "lastSeenAt": "2026-12-24",
+      "weeklyDownloads": 561215,
+      "lastSeenAt": "2026-12-25",
       "score": 5,
       "scoreBreakdown": [
         {
@@ -2081,7 +2081,7 @@
       "stars": 1,
       "weeklyDownloads": 23,
       "deadSince": "2026-11-09",
-      "demotionReason": "仓库 404 已持续 45 天（自 2026-11-09）",
+      "demotionReason": "仓库 404 已持续 46 天（自 2026-11-09）",
       "staleReason": "超过 30 天无更新（自 2026-11-21）",
       "score": 5,
       "scoreBreakdown": [
